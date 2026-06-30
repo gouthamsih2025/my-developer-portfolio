@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Meta Tags -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="R. Goutham — Second-Year B.Tech CSE Student at VIT Chennai. Aspiring Full-Stack Developer passionate about building useful web applications." />
+  <meta name="keywords" content="R. Goutham, portfolio, developer, VIT Chennai, full-stack, CSE student" />
+  <meta name="author" content="R. Goutham" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="R. Goutham | Developer Portfolio" />
+  <meta property="og:description" content="Aspiring Full-Stack Developer — B.Tech CSE at VIT Chennai." />
+  <meta property="og:type" content="website" />
+
+  <title>Home | R. Goutham Portfolio</title>
+
+  <!-- Favicon (emoji fallback) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <!-- ======================================================
+       NAVIGATION BAR (shared across all pages)
+       ====================================================== -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo" aria-label="R. Goutham — Home">
+        <div class="nav-logo-dot" aria-hidden="true"></div>
+        R.<span class="logo-accent">Goutham</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links" role="list">
+        <li><a href="index.html"   id="nav-home"    aria-current="page">Home</a></li>
+        <li><a href="about.html"   id="nav-about">About</a></li>
+        <li><a href="contact.html" id="nav-contact">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Button (Mobile) -->
+      <button
+        class="hamburger"
+        id="hamburger"
+        aria-label="Toggle mobile menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation Menu -->
+  <nav id="mobile-nav" aria-label="Mobile navigation" role="navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <!-- ======================================================
+       MAIN CONTENT
+       ====================================================== -->
+  <main class="page-wrapper">
+
+    <!-- ---- HERO SECTION ---- -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-heading">
+      <!-- Background decoration -->
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-orb"     aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero-content">
+
+          <!-- Badge -->
+          <div class="hero-badge" aria-label="Status">
+            B.Tech CSE · VIT Chennai · 2025–2029
+          </div>
+
+          <!-- Name -->
+          <h1 class="hero-name" id="hero-heading">
+            <span class="name-highlight">R. Goutham</span>
+          </h1>
+
+          <!-- Typewriter Role -->
+          <p class="hero-role">
+            <span id="typewriter" aria-live="polite" aria-atomic="true">Aspiring Full-Stack Developer</span>
+          </p>
+
+          <!-- Introduction -->
+          <p class="hero-intro">
+            I am a Computer Science student passionate about learning software development
+            and building useful web applications. I enjoy improving my programming skills
+            and solving problems through technology.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero-buttons">
+            <a href="about.html" class="btn btn-primary" id="btn-explore">
+              ✦ Explore My Journey
+            </a>
+            <a href="contact.html" class="btn btn-outline" id="btn-contact">
+              Contact Me →
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ---- HIGHLIGHT CARDS ---- -->
+    <section class="highlights-section" aria-label="Quick highlights">
+      <div class="container">
+        <div class="highlights-grid reveal-stagger">
+
+          <!-- Card 1 -->
+          <div class="highlight-card" role="article">
+            <div class="highlight-icon" aria-hidden="true">🎓</div>
+            <div>
+              <div class="highlight-label">Second-Year Student</div>
+              <div class="highlight-sub">VIT Chennai · B.Tech CSE</div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="highlight-card" role="article">
+            <div class="highlight-icon" aria-hidden="true">⚡</div>
+            <div>
+              <div class="highlight-label">Full-Stack Learner</div>
+              <div class="highlight-sub">HTML · CSS · JavaScript · Python</div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="highlight-card" role="article">
+            <div class="highlight-icon" aria-hidden="true">🔁</div>
+            <div>
+              <div class="highlight-label">Always Learning</div>
+              <div class="highlight-sub">Consistent · Curious · Driven</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================
+       FOOTER
+       ====================================================== -->
+  <footer id="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-name">R. Goutham</div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/gouthamsikh2025" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+      <p class="footer-copy">
+        &copy; 2025 R. Goutham — Crafted with 💛 for my internship task.
+      </p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
